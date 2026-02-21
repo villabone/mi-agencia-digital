@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impulsa tu Negocio | Servicios de Marketing Digital</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #052c65;
+            --text-dark: #212529;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .hero-title {
+            font-weight: 700;
+            font-size: 3rem;
+            line-height: 1.2;
+            color: var(--secondary-color);
+        }
+
+        /* Services Cards */
+        .service-card {
+            border: none;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            background: #fff;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(13, 110, 253, 0.1);
+            color: var(--primary-color);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 80px 0;
+        }
+
+        /* Form styling */
+        .form-control {
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #fff;
+            padding: 40px 0;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">JOSE<span>VILLABONA</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-lg-3 px-4" href="#contacto">Escríbeme</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill mb-3">🚀 ¿Tienes un negocio y quieres vender más?</span>
+                    <h1 class="hero-title mb-4">Transformo tu presencia digital en una máquina de ventas</h1>
+                    <p class="lead text-muted mb-5">Estrategias personalizadas para que tu negocio destaque donde tus clientes están buscando hoy.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#contacto" class="btn btn-primary btn-lg px-4 py-3">Empezar ahora</a>
+                        <a href="#servicios" class="btn btn-outline-secondary btn-lg px-4 py-3">Ver servicios</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80" alt="Estrategia Digital" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-5 my-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Mis Soluciones Estratégicas</h2>
+                <p class="text-muted">Todo lo que necesitas para dominar el mercado local e internacional.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card service-card p-4">
+                        <div class="icon-box">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h5 class="fw-bold">Página Web</h5>
+                        <p class="text-muted small">Diseño profesional y optimizado para convertir visitantes en clientes reales.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card service-card p-4">
+                        <div class="icon-box">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h5 class="fw-bold">Google Mi Negocio</h5>
+                        <p class="text-muted small">Aparece en los primeros resultados de mapas y búsquedas locales de tu ciudad.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card service-card p-4">
+                        <div class="icon-box">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h5 class="fw-bold">Redes Sociales</h5>
+                        <p class="text-muted small">Gestión de contenido que conecta emocionalmente con tu audiencia ideal.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card service-card p-4">
+                        <div class="icon-box">
+                            <i class="bi bi-megaphone"></i>
+                        </div>
+                        <h5 class="fw-bold">Publicidad Digital</h5>
+                        <p class="text-muted small">Campañas de alto impacto en Google Ads y Meta Ads (FB/IG) para resultados rápidos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="cta-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="fw-bold display-5">¿Listo para llevar tu negocio al siguiente nivel?</h2>
+                    <p class="lead opacity-75">Cuéntame sobre tu proyecto y te enviaré una propuesta personalizada por WhatsApp.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg p-4 text-dark">
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Tu Nombre</label>
+                                <input type="text" id="nombre" class="form-control" placeholder="Ej. Juan Pérez" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Correo Electrónico (Opcional)</label>
+                                <input type="email" id="email" class="form-control" placeholder="nombre@empresa.com">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Servicio de interés</label>
+                                <select id="servicio" class="form-select">
+                                    <option value="Página Web">Página Web</option>
+                                    <option value="Google Mi Negocio">Google Mi Negocio</option>
+                                    <option value="Redes Sociales">Redes Sociales</option>
+                                    <option value="Publicidad">Publicidad (Ads)</option>
+                                    <option value="Pack Completo">Pack Completo 🚀</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold">Mensaje</label>
+                                <textarea id="mensaje" class="form-control" rows="4" placeholder="¿En qué puedo ayudarte?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3 fw-bold">
+                                <i class="bi bi-whatsapp me-2"></i> Enviar a WhatsApp
+                            </button>
+                        </form>
+                        <div id="successMessage" class="alert alert-success mt-3 d-none" role="alert">
+                            ¡Perfecto! Abriendo WhatsApp...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="fw-bold text-primary mb-2">JOSE VILLABONA</p>
+            <p class="text-muted small mb-4">Ayudando a negocios locales a crecer desde 2015</p>
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="https://www.instagram.com/wizarsocial/" class="text-dark fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/josevillabonacom" class="text-dark fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.linkedin.com/in/jose-villabona/" class="text-dark fs-5"><i class="bi bi-linkedin"></i></a>
+                <a href="https://wa.me/573173997026" class="text-dark fs-5"><i class="bi bi-whatsapp"></i></a>
+            </div>
+            <p class="text-muted x-small">&copy; 2015 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = this.querySelector('button');
+            const success = document.getElementById('successMessage');
+            
+            // --- CONFIGURACIÓN ---
+            // Pon tu número aquí (Formato internacional: Código de país + número)
+            // Ejemplo para México: 521XXXXXXXXXX, Colombia: 57XXXXXXXXXX
+            const miTelefono = "573103414493"; 
+
+            // 1. Capturar datos del formulario
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value || "No proporcionado";
+            const servicio = document.getElementById('servicio').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            // 2. Construir el mensaje formateado para WhatsApp
+            const textoMensaje = `¡Hola! 👋%0A%0AMe interesa un servicio de marketing:%0A%0A` +
+                                `*Nombre:* ${nombre}%0A` +
+                                `*Email:* ${email}%0A` +
+                                `*Servicio:* ${servicio}%0A` +
+                                `*Mensaje:* ${mensaje}`;
+
+            const urlWa = `https://wa.me/${miTelefono}?text=${textoMensaje}`;
+
+            // 3. Efecto visual en el botón
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Redirigiendo...';
+            success.classList.remove('d-none');
+            
+            // 4. Redirigir después de un pequeño delay
+            setTimeout(() => {
+                window.open(urlWa, '_blank');
+                
+                // Resetear el estado del botón
+                btn.disabled = false;
+                btn.innerHTML = '<i class="bi bi-whatsapp me-2"></i> Enviar a WhatsApp';
+                success.classList.add('d-none');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
